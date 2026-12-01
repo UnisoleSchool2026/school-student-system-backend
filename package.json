@@ -26,7 +26,7 @@
     "test:tests-dpps": "node scripts/test_tests_dpps.js"
   },
   "dependencies": {
-    "@google/genai": "^2.32.0",
+    "@google/genai": "^3.6.1",
     "cors": "^2.8.5",
     "docx": "^9.14.0",
     "dotenv": "^16.4.5",
